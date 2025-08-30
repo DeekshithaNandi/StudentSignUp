@@ -1,0 +1,60 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background: #F7F4EA;
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+.login-container{
+  background: #fff;
+  padding: 80px;
+  /* padding-left: 100px; */
+  border-radius: 8px;
+  width: 300px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+input {
+  display: block;
+  width: 100%;
+  margin-top: 15px;
+  padding: 10px;
+  font-size: 14px;
+}
+/* Blink animation */
+/* @keyframes blink {
+    0% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+} */
+
+/* Apply blink effect to h1 */
+h1 {
+    /* animation: blink 0.25s linear infinite; */
+    text-align: center;
+}
+
+button {
+  margin-top: 20px;
+  width: 107%;
+  padding: 10px;
+  background: #1C6EA4;
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+button:hover {
+  background: #33A1E0;
+}
+#message {
+  margin-top: 15px;
+  color: red;
+  text-align: center;
+}

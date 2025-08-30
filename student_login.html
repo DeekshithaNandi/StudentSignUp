@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student-Login</title>
+    <link rel="stylesheet" href="student_login.css">
+</head>
+<body>
+    
+    <div class="login-container">
+        <form id="login-form">
+
+            <H1 style="color: #1C6EA4;">Student Details</H1>
+
+            Username: <br><input type="text" id="Username" name="data[Username]" placeholder="username" ><br>
+            Email: <br><input type="email" id="Email" name="data[Email]" placeholder="email" ><br>
+            Password: <br><input type="password" id="Password" name="data[Password]" placeholder="password" ><br>
+            <!-- Gender: <input type="text" id="Gender" name="data[Gender]" placeholder="gender" required><br> -->
+            PhoneNumber: <br><input type="text" id="PhoneNumber" name="data[PhoneNumber]" placeholder="PhoneNumber" ><br><br>
+            
+            <label for="Gender">Gender: </label><br><br>
+            <select name="data[Gender]" id="Gender" style="width: 106%;" size="1px">  
+                <option value="Male">Male</option><br>
+                <option value="Female">Female</option><br>
+                <option value="Others">Others</option><br>
+            </select>
+           
+             <br><br>
+            <label for="DOB">DOB: </label>
+            <input type="date" id="DOB" name="data[DOB]">
+
+            <button type="submit">SignIn</button>
+            <p id="message"></p>
+
+        </form>
+    </div>
+    <script src="student_login.js"></script>
+
+</body>
+</html>
